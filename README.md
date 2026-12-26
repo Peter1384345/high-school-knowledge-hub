@@ -4,7 +4,7 @@
 
 > 高中三年六科重点难点考点一站式知识库 · 单文件离线浏览 · 书香动态界面
 
-![License](https://img.shields.io/badge/license-MIT-blue)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
 ![Status](https://img.shields.io/badge/status-active-brightgreen)
 ![Stars](https://img.shields.io/github/stars/Peter1384345/high-school-knowledge-hub?style=flat)
 
@@ -110,4 +110,4 @@ node server.mjs        # 本地预览
 
 ## License
 
-[MIT](LICENSE)
+[MIT + No Capture License (MITNC-1.1)](LICENSE)
